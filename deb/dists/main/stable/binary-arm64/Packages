@@ -1,0 +1,15 @@
+Package: hollowayhiai
+Version: 0.0.1
+Architecture: arm64
+Maintainer: (Holloway) Chew, Kean Ho <hello@hollowaykeanho.com>
+Installed-Size: 112
+Homepage: https://www.hollowaykeanho.com/
+Priority: optional
+Section: devel
+Filename: pool/stable/h/hollowayhiai/hollowayhiai_0.0.1_arm64.deb
+Size: 12296
+SHA256: 61801622d088135f61f792f5709081846360cb39f109787a433771603112d018
+SHA1: bddfbca7a69a9ebe16604b631c8ff044b68a7765
+MD5sum: 4f58d78d436c050583d80f1f73dbaacd
+Description: Turn every computer's terminal into an interactive AI prompt.
+
